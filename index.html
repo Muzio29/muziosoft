@@ -35,8 +35,8 @@
     })(window, document, "clarity", "script", "zeg2iufwgp");
   </script>
 
-  <!-- Umami Analytics (sostituisci con lo script esatto copiato da Umami) -->
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="TUO_WEBSITE_ID"></script>
+  <!-- Umami Analytics (sostituisci TUO_WEBSITE_ID con il tuo ID) -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="07e3f3ae-e9b2-43fa-80a4-82d9817f883b"></script>
 </head>
 
 <body class="bg-slate-950 text-slate-100 min-h-screen font-sans flex flex-col justify-between selection:bg-amber-500 selection:text-slate-950">
@@ -93,6 +93,7 @@
       <div class="flex flex-col justify-center items-center gap-5 w-full max-w-md mx-auto">
         <div class="w-full flex flex-col items-center gap-3">
           <a href="https://github.com/Muzio29/muziosoft/releases/download/1.0.0/Roulette.Top.Setup.1.0.0.exe"
+             data-umami-event="download_roulette_top"
              onclick="clarity('event','download_roulette_top')"
              class="w-full px-8 py-4 bg-gradient-to-r from-amber-500 to-yellow-400 hover:from-amber-400 hover:to-yellow-300 text-slate-950 font-extrabold text-lg rounded-2xl shadow-xl shadow-amber-500/20 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-3 group">
             <span class="text-2xl group-hover:scale-110 transition-transform">🚀</span>
@@ -114,6 +115,7 @@
         <div class="w-full flex flex-col items-center gap-2 pt-2">
           <a href="https://www.paypal.com/donate/?hosted_button_id=9VAQSPZTPVHBQ"
              target="_blank"
+             data-umami-event="donazione_paypal"
              onclick="clarity('event','donazione_paypal')"
              class="w-full px-8 py-3.5 bg-slate-900 hover:bg-slate-800 text-white border border-amber-500/40 hover:border-amber-400 font-bold text-base rounded-2xl shadow-lg transition flex items-center justify-center gap-3 group">
             <span class="text-xl group-hover:scale-110 transition-transform">☕</span>
@@ -328,8 +330,6 @@
             I certificati di firma digitale per sviluppatori hanno costi annuali elevati; per mantenere il software gratuito, l'eseguibile non è firmato digitalmente. Windows SmartScreen avvisa automaticamente per qualsiasi nuovo programma indipendente scaricato dal web.
           </p>
         </details>
-
-     
       </div>
     </section>
 
@@ -385,3 +385,6 @@
 
 </body>
 </html>
+```[cite: 8]
+
+Appena lo salvi su GitHub e finisce il deploy su Pages, apri il sito con **Ctrl + F5** e prova a cliccare anche su uno dei due pulsanti per vedere subito l'evento comparire su Umami.
