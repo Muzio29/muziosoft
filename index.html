@@ -16,7 +16,7 @@
       theme: {
         extend: {
           fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+            sans: ['"Plus Jakarta+Sans"', 'sans-serif']
           }
         }
       }
@@ -82,14 +82,13 @@
         </div>
 
         <p class="text-slate-200 text-lg md:text-xl max-w-2xl mx-auto font-normal leading-relaxed">
-          Il monitor desktop per tracciare in tempo reale i ritardi su <strong>Chance Semplici</strong>, <strong>Dozzine</strong>, <strong>Colonne</strong> e <strong>Sestine</strong>, con cattura live da <strong>AdmiralBet</strong>.
+          Il monitor desktop per tracciare in tempo reale i ritardi su <strong>Chance Semplici</strong>, <strong>Dozzine</strong>, <strong>Colonne</strong>, <strong>Sestine</strong>, <strong>Carrè</strong>, <strong>Terzine</strong>, <strong>Cavalli</strong> e <strong>Numeri</strong> (0–36), con cattura live da <strong>AdmiralBet</strong>.
         </p>
       </div>
 
       <!-- PULSANTI DOWNLOAD & DONAZIONE -->
       <div class="flex flex-col justify-center items-center gap-5 w-full max-w-md mx-auto">
         <div class="w-full flex flex-col items-center gap-3">
-          <!-- Controlla che il nome del file .exe corrisponda a quello pubblicato nella Release 1.0.1 su GitHub -->
           <a href="https://github.com/Muzio29/muziosoft/releases/download/1.1.0/Roulette.Monitor.Setup.1.1.0.exe"
              data-umami-event="download_roulette_monitor"
              onclick="clarity('event','download_roulette_monitor')"
@@ -180,7 +179,7 @@
           </div>
           <div class="relative aspect-video bg-slate-950 overflow-hidden cursor-zoom-in" onclick="event.stopPropagation(); openLightbox(this.querySelector('img'))">
             <img src="img/screen2.png"
-                 alt="Dettaglio delle finestre dei tavoli: monitoraggio di chance semplici, colonne, dozzine e sestine"
+                 alt="Dettaglio delle finestre dei tavoli: monitoraggio di chance semplici, colonne, dozzine, sestine, carrè, terzine, cavalli e numeri"
                  class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
             <div class="absolute inset-0 bg-slate-950/0 group-hover:bg-slate-950/30 transition flex items-center justify-center">
               <span class="opacity-0 group-hover:opacity-100 bg-slate-900/90 text-emerald-300 text-xs font-bold px-3 py-1.5 rounded-full border border-emerald-500/30 transition">
@@ -189,9 +188,9 @@
             </div>
           </div>
           <div class="p-4 space-y-1 flex-1">
-            <h4 class="font-bold text-white text-sm">2. Chance Semplici, Colonne, Dozzine e Sestine</h4>
+            <h4 class="font-bold text-white text-sm">2. Chance, Dozzine, Colonne, Sestine, Carrè, Terzine, Cavalli e Numeri</h4>
             <p class="text-xs text-slate-400 leading-relaxed">
-              Nello specifico, le singole finestre monitorano i ritardi di <strong class="text-amber-300">chance semplici</strong>, <strong class="text-fuchsia-300">colonne</strong>, <strong class="text-cyan-300">dozzine</strong> e <strong class="text-lime-300">sestine</strong> per ogni tavolo.
+              Ogni finestra monitora i ritardi di <strong class="text-amber-300">chance semplici</strong>, <strong class="text-cyan-300">dozzine</strong>, <strong class="text-fuchsia-300">colonne</strong>, <strong class="text-lime-300">sestine</strong>, <strong class="text-pink-300">carrè</strong>, <strong class="text-orange-300">terzine</strong>, <strong class="text-violet-300">cavalli</strong> e <strong class="text-teal-300">numeri</strong> (0–36) con soglie configurabili.
             </p>
           </div>
         </div>
@@ -248,7 +247,7 @@
           <span class="text-4xl font-black text-emerald-500/20 absolute top-4 right-5">02</span>
           <h4 class="font-bold text-emerald-300 text-base mb-2">Cattura live o manuale</h4>
           <p class="text-sm text-slate-300 leading-relaxed">
-            Collega AdmiralBet con finestra subito minimizzata.
+            Collega AdmiralBet con finestra subito minimizzata oppure inserisci i numeri manualmente con pochi clic.
           </p>
         </div>
 
@@ -256,7 +255,7 @@
           <span class="text-4xl font-black text-sky-500/20 absolute top-4 right-5">03</span>
           <h4 class="font-bold text-sky-300 text-base mb-2">Controlla i ritardi in tempo reale</h4>
           <p class="text-sm text-slate-300 leading-relaxed">
-            Tieni d'occhio Chance, Dozzine, Colonne e Sestine nelle schede e nella tabella comparativa compatta.
+            Tieni d'occhio Chance, Dozzine, Colonne, Sestine, Carrè, Terzine, Cavalli e Numeri nelle schede e nella tabella comparativa compatta.
           </p>
         </div>
       </div>
@@ -274,9 +273,9 @@
           <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 text-xl">
             📊
           </div>
-          <h4 class="font-bold text-slate-100 text-base">Chance, Dozzine, Colonne &amp; Sestine</h4>
+          <h4 class="font-bold text-slate-100 text-base">8 Gruppi di Ritardi Monitorati</h4>
           <p class="text-sm text-slate-300 leading-relaxed">
-            Calcolo simultaneo dei ritardi su tutti i gruppi principali con soglie d'allerta personalizzabili e preavviso a -1 colpo.
+            Calcolo simultaneo dei ritardi su Chance Semplici, Dozzine, Colonne, Sestine, Carrè, Terzine, Cavalli e Numeri (0–36) con soglie configurabili e preavviso a -1 colpo.
           </p>
         </div>
 
